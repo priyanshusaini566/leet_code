@@ -1,0 +1,9 @@
+a=2
+b=4
+c=6
+a=a+b
+b=a-b
+c=a-b
+print(a)
+print(b)
+print(c)
