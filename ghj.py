@@ -9,3 +9,6 @@ for i in range(len(arr)):
 
 for i in range(1,10):
     print(i)
+
+m1=(a11+a22)(b11+b22)
+m2=(a11+a12)b11
